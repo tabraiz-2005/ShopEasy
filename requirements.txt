@@ -1,0 +1,4 @@
+streamlit==1.69.0
+groq==1.7.0
+faiss-cpu==1.16.1
+sentence-transformers==6.3.0
